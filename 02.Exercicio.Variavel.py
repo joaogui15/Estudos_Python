@@ -1,7 +1,7 @@
-NomeCompleto = "João Carlos Guimarães Pinto"
-Idade = 28
-Estado = "Pernambuco"
-Nascimento = "18/04/1997"
+NomeCompleto = "Pedro de Alcântara João Carlos Leopoldo Salvador"
+Idade = 227
+Estado = "Guiana"
+Nascimento = "12/10"
 
 print("Meu nome é ",NomeCompleto,
       ", tenho ",Idade,
