@@ -8,7 +8,7 @@ texto = "Curso de python"
 
 print (texto)
 
-nome = "João Carlos Guimarães Pinto"
+nome = "Pedro de Alcântara João Carlos Leopoldo Salvador"
 Idade = 28
 
 print('Nome: ', nome)
