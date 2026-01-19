@@ -5,6 +5,7 @@
 # ficando enormes, complexos e difíceis, é altamente recomendável que você vá 
 # comentando seu código
 
+# Comentar ajuda a entender códigos longos e ajuda a futuramente otimizar
 
 # Recebe dados do usuário
 var1 = float( input("Digite um numero: ") )
